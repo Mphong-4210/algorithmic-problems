@@ -28,7 +28,7 @@ void solve(){
 
     for(ll i = 2; i <= n; i++){
         mx = max(mx, a[i]);
-        cout << mx << ' ';
+        cout << mx*(mx+1)/2 << ' ';
     }
 }
 
