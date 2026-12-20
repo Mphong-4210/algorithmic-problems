@@ -1,6 +1,6 @@
 # Algorithmic Problem Solving
 
-A collection of algorithmic and data structure problem solutions organized as I solve and refine them.
+A collection of algorithmic and data structure problem solutions organized as I solve and refine them overtime.
 
 ## Overview
 
