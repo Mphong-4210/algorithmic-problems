@@ -47,7 +47,7 @@ freopen("DDNN.OUT", "w", stdout);
         path.push_back(x);
     }
 
-    cout << path.size();
+    cout << path.size()*u;
 
     return 0;
 }
